@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rowan — Three motion studies</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101011;color:#fff9ec;font:16px/1.5 system-ui,sans-serif}main{max-width:1120px;width:92%;margin:auto;padding:32px 0 60px}header{display:flex;align-items:baseline;justify-content:space-between;gap:8px;border-top:1px solid #605e59;padding:16px 0 24px}h1{font:normal italic clamp(36px,5vw,65px)/1.1 Georgia,serif;margin:0}small{font:12px/1.35 monospace;letter-spacing:2px;color:#d1c59e}section{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#201f22;border-radius:15px}h2{font:normal 25px/1.2 Georgia,serif;margin:19px 0 7px}p{margin:0;font-size:15px;color:#b9b7b1}article:nth-child(1) h2{color:#ffc597}article:nth-child(2) h2{color:#a1ecff}article:nth-child(3) h2{color:#c0fb91}
+@media(max-width:740px){main{max-width:400px}section{display:block}article{margin-bottom:40px}header{display:block}h1{margin-bottom:10px}video{max-height:76svh;object-fit:contain}}
+</style>
+<main>
+<header><h1>Three motion studies</h1><small>ROWAN &nbsp; / &nbsp; ORIGINAL DEMOS</small></header>
+<section>
+<article id="three"><video playsinline controls preload="none" poster="Three.jpg" src="Three.mp4" aria-label="A birthday puzzle, with open captions"></video>
+<h2>01 &nbsp; A birthday puzzle</h2><p>Two dates resolve to one number. Codex and Python animated the digits. Sound generated the English narration.</p></article>
+<article id="quarter"><video playsinline controls preload="none" poster="Quarter.jpg" src="Quarter.mp4" aria-label="The first quarter Moon, with open captions"></video>
+<h2>02 &nbsp; First quarter</h2><p>A shaded sphere and an overhead orbit explain the name. Codex, NumPy and Pillow for the motion, Sound for narration.</p></article>
+<article id="star"><video playsinline controls preload="none" poster="Star.jpg" src="Star.mp4" aria-label="Drawing a star with five points, with open captions"></video>
+<h2>03 &nbsp; Skip one dot</h2><p>A geometric puzzle drawn one stroke at a time. Codex and Python for the animation, Sound for voice and FFmpeg for the final mix.</p></article>
+</section>
+</main>
+<script>const videos=document.querySelectorAll('video');for(const active of videos)active.addEventListener('play',()=>{for(const other of videos)if(active!==other)other.pause()});</script>
+</html>
